@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+## [0.1.6] - 2026-12-05
 ### Added
 - Themes: **Settings → This app** gets a theme picker with System, Dark, Light, Dracula, Nord, Solarized Dark, EmUp Light, EmUp Dark and Catppuccin Latte, Frappé, Macchiato and Mocha. A theme shows as soon as it's picked and is kept on **Save**, and the window frame follows it.
 
@@ -55,4 +57,5 @@ First release.
 - Alerts and quotas: rate rules and daily, weekly or monthly data quotas, with desktop notifications. Administrators can create, edit, switch off and delete rules from the app, with a preview against recorded traffic; notifications can be muted per rule.
 - Linux packages (.deb and .rpm, for the service and for the app) and a Windows setup program with the app and the service.
 
-[Unreleased]: https://github.com/BGuardian76/NetEmUp/compare/v0.1.5...HEAD
+[Unreleased]: https://github.com/BGuardian76/NetEmUp/compare/v0.1.6...HEAD
+[0.1.6]: https://github.com/BGuardian76/NetEmUp/releases/tag/v0.1.6
