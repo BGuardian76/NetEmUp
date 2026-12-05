@@ -56,4 +56,3 @@ First release.
 - Linux packages (.deb and .rpm, for the service and for the app) and a Windows setup program with the app and the service.
 
 [Unreleased]: https://github.com/BGuardian76/NetEmUp/compare/v0.1.5...HEAD
-[0.1.5]: https://github.com/BGuardian76/NetEmUp/releases/tag/v0.1.5
